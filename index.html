@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anox.ai - Explore the future of technology and artificial intelligence.">
+  <title>Anox.ai | Future Starts Here</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">ANOX<span>.AI</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+    </nav>
+
+    <a href="#features" class="nav-button">Explore</a>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="glow"></div>
+
+      <p class="tagline">WELCOME TO THE FUTURE</p>
+
+      <h1>
+        THINK BEYOND.<br>
+        <span>GO BEYOND.</span>
+      </h1>
+
+      <p class="description">
+        Discover a new world of technology,
+        innovation and artificial intelligence.
+        The future starts with Anox.ai.
+      </p>
+
+      <div class="hero-buttons">
+        
+<button onclick="startExperience()">
+  Get Started <span>→</span>
+</button>
+
+
+        <a href="#about" class="secondary-button">
+          Discover More
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>INNOVATION</span>
+        <span>TECHNOLOGY</span>
+        <span>FUTURE</span>
+      </div>
+
+    </section>
+
+    <section class="about" id="about">
+      <p class="tagline">ABOUT ANOX.AI</p>
+      <h2>Technology Without Limits.</h2>
+      <p>
+        A new digital experience built for
+        creativity, innovation and the future.
+      </p>
+    </section>
+
+    <section class="features" id="features">
+      <p class="tagline">EXPLORE MORE</p>
+      <h2>Discover Our World</h2>
+
+      <div class="feature-card">
+        <h3>Artificial Intelligence</h3>
+        <p>Explore the possibilities of AI.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Modern Technology</h3>
+        <p>Discover the next generation of technology.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Innovation</h3>
+        <p>Imagine. Create. Innovate.</p>
+      </div>
+    </section>
+
+</main>
+
+<section class="dashboard" id="dashboard">
+
+  <div class="dashboard-header">
+    <h2>ANOX<span>.AI</span></h2>
+    <p>YOUR AI UNIVERSE</p>
+  </div>
+
+  
+<div class="dashboard-hero">
+
+  <div class="hero-text">
+    <p class="hero-tag">WELCOME TO THE FUTURE</p>
+
+    <h1>Welcome to Anox.ai</h1>
+
+    <p class="dashboard-subtitle">
+      Your All-in-One AI Assistant
+    </p>
+
+    <p class="hero-description">
+      Ask questions, explore ideas, create and achieve more with AI.
+    </p>
+
+    <button onclick="openChat()">
+      Start AI Chat →
+    </button>
+  </div>
+
+  <div class="hero-robot">
+    <img src="images/Screenshot_20221222-154259.jpg" alt="Anox AI Robot">
+  </div>
+
+</div>
+
+ <div class="dashboard-grid">
+
+    <div class="dashboard-card" onclick="openChat()">
+  <h3>🤖 AI Chat</h3>
+  <p>Talk with your AI assistant.</p>
+</div>
+
+    <div class="dashboard-card">
+      <h3>🎨 AI Images</h3>
+      <p>Explore creative image tools.</p>
+    </div>
+
+    <div class="dashboard-card">
+      <h3>💻 AI Coding</h3>
+      <p>Create and explore code.</p>
+    </div>
+
+    <div class="dashboard-card">
+      <h3>⚡ AI Tools</h3>
+      <p>Discover powerful AI tools.</p>
+    </div>
+
+  </div>
+
+  <p class="dashboard-footer">
+    THINK. CREATE. INNOVATE.
+  </p>
+
+</section>
+<!-- ANOX AI CHAT -->
+
+<div class="chat-section" id="ai-chat">
+
+  <button class="back-button" onclick="closeChat()">
+    ← Back to Dashboard
+  </button>
+
+  <div class="chat-header">
+    <h2>ANOX<span>.AI</span> CHAT</h2>
+    <p>Your AI Assistant</p>
+  </div>
+
+  <div class="chat-box" id="chat-box">
+    <div class="ai-message">
+      Hello! Welcome to Anox.ai. How can I help you?
+    </div>
+  </div>
+
+  <div class="chat-input-area">
+    <input type="text" id="user-input"
+      placeholder="Ask Anox AI anything...">
+    <button onclick="sendMessage()">Send ➤</button>
+  </div>
+
+</div>
+<footer>
+    <p>© 2026 Anox.ai. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
